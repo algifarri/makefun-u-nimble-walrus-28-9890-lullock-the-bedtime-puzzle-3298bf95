@@ -1,0 +1,35 @@
+/* Lullock — the page around the canvas: dark, quiet, out of the way. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #10131f;
+  color: #f2ead8;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage {
+  width: min(960px, 96vw);
+  padding: 18px 0 8px;
+  text-align: center;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  touch-action: none;
+  cursor: grab;
+  background: #171d33;
+}
+canvas:active { cursor: grabbing; }
+.note {
+  margin: 12px 0 0;
+  font-size: 15px;
+  font-style: italic;
+  color: #cbbf9f;
+  line-height: 1.5;
+}
+.note.small { font-size: 12.5px; margin-top: 4px; color: #97896a; }
