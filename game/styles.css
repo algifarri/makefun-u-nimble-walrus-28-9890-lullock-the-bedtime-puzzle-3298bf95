@@ -1,0 +1,85 @@
+/* Lullock — calm low-contrast styling for the page around the canvas. */
+:root {
+  --ink: #cfd4e6;
+  --ink-dim: #8d94ad;
+  --panel: rgba(16, 20, 38, 0.55);
+  --line: rgba(207, 212, 230, 0.22);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e1a;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  position: relative;
+  width: min(960px, 96vw);
+}
+
+#sky {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  background: #141830;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+#caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 64px;
+  text-align: center;
+  font-style: italic;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+#controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+button:hover { border-color: rgba(207, 212, 230, 0.55); }
+button:focus-visible { outline: 2px solid #aab4d8; outline-offset: 2px; }
+
+#hint {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-dim);
+  letter-spacing: 0.03em;
+}
